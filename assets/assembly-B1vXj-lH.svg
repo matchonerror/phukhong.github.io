@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 460" fill="none" stroke="#90c4e7" stroke-width="1.6" stroke-linejoin="round">
+  <defs>
+    <linearGradient id="steel">
+      <stop stop-color="#173752"/><stop offset=".35" stop-color="#315879"/><stop offset="1" stop-color="#10263e"/>
+    </linearGradient>
+    <radialGradient id="aura">
+      <stop stop-color="#2ab9fb" stop-opacity=".24"/><stop offset="1" stop-color="#2ab9fb" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="vents" width="5" height="6" patternUnits="userSpaceOnUse">
+      <path d="M0 0H5" stroke-width="2"/>
+    </pattern>
+    <g id="sensor" stroke="#ffb663">
+      <circle r="11" fill="#ffb663" fill-opacity=".12"/>
+      <circle r="4" fill="#ffbe72"/>
+    </g>
+    <g id="pins" stroke-width="3">
+      <path d="M-42-66v12m14-12v12m14-12v12m14-12v12m14-12v12m14-12v12m14-12v12"/>
+    </g>
+    <g id="silo">
+      <path d="M-28 97v61h56V97M-28 115l56 43m0-43-56 43"/>
+      <path d="M-32 14 0 0l32 14v82L6 126H-6L-32 96Z" fill="url(#steel)"/>
+      <path d="M-32 14h64m-64 8h64m-64 33h64m-64 33h64m-64 8h64M-23 23v64M23 23v64" stroke-width="1"/>
+      <path d="M-6 126v9H6v-9M0 135v13h35" stroke-width="3"/>
+      <path d="M-23 65h46v22h-46Z" stroke="none" fill="#6eccef" fill-opacity=".28"/>
+      <path d="M-23 65h46" stroke="#81defc"/>
+    </g>
+    <g id="part" fill="#203f5d">
+      <path d="M-15 0v-17h6v-7H9v7h6V0Z"/>
+      <path d="M-10-12h20m-20 5h20" stroke-width="1"/>
+    </g>
+    <g id="datum" stroke-width="1"><path d="M-6 0H6M0-6V6"/></g>
+  </defs>
+
+  <circle cx="320" cy="112" r="151" fill="url(#aura)" stroke="none"/>
+  <g opacity=".45">
+    <path d="M14 112H626M320 5V449M22 219H618M22 412H618" stroke-dasharray="14 5 2 5"/>
+    <use href="#datum" x="30" y="31"/><use href="#datum" x="610" y="31"/>
+    <use href="#datum" x="30" y="429"/><use href="#datum" x="610" y="429"/>
+    <circle cx="320" cy="112" r="101" stroke-dasharray="3 7"/>
+    <circle cx="320" cy="112" r="91" stroke-width=".7"/>
+  </g>
+
+  <!-- Telemetry and inference -->
+  <g stroke="#62c9f8">
+    <path d="M36 112h25l9-13 9 23 10-48 12 77 10-50 9 19 10-8h32l14-14h90M154 131h33l11-11h67M181 80h34l9 9h42"/>
+    <path d="M374 98h58l26-26h30M374 112h114M374 126h58l26 26h30"/>
+    <path d="M488 72l55-21-55 61 55 58-55-18 55-40-55-40m0 40h55m0-61 55 38-55 23 55 22-55 36m0-119 55 83m-55 36 55-81" opacity=".7"/>
+    <g fill="#173752" stroke-width="2.5">
+      <circle cx="488" cy="72" r="6"/><circle cx="488" cy="112" r="6"/><circle cx="488" cy="152" r="6"/>
+      <circle cx="543" cy="51" r="6"/><circle cx="543" cy="112" r="6"/><circle cx="543" cy="170" r="6"/>
+      <circle cx="598" cy="89" r="6"/><circle cx="598" cy="134" r="6"/>
+    </g>
+  </g>
+  <g transform="translate(320 112)">
+    <use href="#pins"/><use href="#pins" transform="rotate(90)"/>
+    <use href="#pins" transform="rotate(180)"/><use href="#pins" transform="rotate(270)"/>
+    <rect x="-55" y="-55" width="110" height="110" rx="8" fill="#163958" stroke="#bce9ff" stroke-width="2.5"/>
+    <rect x="-44" y="-44" width="88" height="88" rx="4" fill="#102943" stroke="#ffb663"/>
+    <path d="M-29 21-14-21H-9L6 21M-23 7H0M21-21V21" stroke="#ffb663" stroke-width="8"/>
+    <circle cx="-49" cy="-49" r="1.6" fill="#bce9ff"/>
+  </g>
+  <g stroke="#ffb663" stroke-width="2">
+    <path d="M292 178v13l-18 18H87v49M320 178v65M348 178v13l18 18h177v82" stroke-dasharray="6 5"/>
+    <path d="m222 203 7 6-7 6m190-12-7 6 7 6m-98 13 6-7 6 7"/>
+  </g>
+
+  <!-- Storage, injection molding and conveyor -->
+  <use href="#silo" x="87" y="247"/>
+  <use href="#silo" x="163" y="247"/>
+  <path d="M122 395h84V231h77v13M198 395h15V238h61v7" stroke-width="2.5"/>
+  <path d="M253 246h67v28l-24 30v10h-19v-10l-24-30Z" fill="url(#steel)"/>
+  <path d="M253 254h67m-67 20h67m-43 30h19"/>
+  <path d="M232 405V312h115v-32h120v125Z" fill="#173b5b"/>
+  <path d="M240 321h94v52h-94Z" fill="#0c253e"/>
+  <path d="M247 332h80m-80 30h80m-80-15h80" stroke-width="3"/>
+  <path d="M257 326h10v42h-10zm42 0h18v42h-18zm-22 8h10v26h-10Z" fill="url(#steel)"/>
+  <path d="M347 280v125m-115-24h235m-115-91h73v83h-73Z"/>
+  <path d="M360 298h56v57h-56Z" fill="#0c253e"/>
+  <path d="M365 348l34-43m-20 43 29-37" opacity=".45"/>
+  <path d="M430 290h30v38h-30Z" fill="#102943"/>
+  <path d="M436 301h18m-18 6h12m-12 6h15" stroke="#62c9f8"/>
+  <rect x="431" y="349" width="28" height="24" fill="url(#vents)" stroke="none"/>
+  <path d="M447 280v-12h-8v-16h16v16h-8m-8-8h16M242 392h20m9 0h20M225 405h251"/>
+  <path d="M467 350h137v14H467m16 0v41m109-41v41m-109-20h109" fill="#1e4363"/>
+  <path d="M470 357H600" stroke-width="6" stroke-dasharray="2 7"/>
+  <use href="#part" x="492" y="350"/><use href="#part" x="543" y="350"/><use href="#part" x="591" y="350"/>
+  <path d="M521 350v-50h44v50" stroke-width="3"/>
+  <path d="M543 300v24" stroke="#ffb663" stroke-dasharray="3 3"/>
+  <path d="M35 405H612" stroke-width="2"/>
+  <use href="#sensor" x="87" y="255"/><use href="#sensor" x="320" y="246"/><use href="#sensor" x="543" y="300"/>
+</svg>

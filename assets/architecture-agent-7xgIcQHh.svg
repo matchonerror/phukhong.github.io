@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 915" width="1440" height="915" lang="fr" aria-labelledby="title description">
+  <title id="title">Architecture de l’agent IA</title>
+  <desc id="description">Le prompt système définit les règles de vérification et le format de réponse. Mistral Small 3.2 utilise les outils métier via LangGraph pour vérifier la disponibilité des matières d’un ordre de fabrication. Django affiche le résultat.</desc>
+  <style>
+    text { font: 20px 'IBM Plex Sans', 'Segoe UI', Arial, sans-serif; fill: #526067 }
+    .heading { font-size: 25px; font-weight: 600; fill: #222b30 }
+    .accent { fill: #20667c }
+    .detail { font-size: 18px }
+    .tool { font-size: 20px; font-weight: 600; fill: #222b30 }
+    .arrow { fill: none; stroke: #20667c; stroke-width: 2.5; marker-end: url(#tip) }
+  </style>
+  <defs>
+    <marker id="tip" markerWidth="7" markerHeight="7" refX="5" refY="3.5" orient="auto">
+      <path d="M1 1L5 3.5 1 6" fill="none" stroke="#20667c"/>
+    </marker>
+  </defs>
+  <rect width="1440" height="915" fill="white"/>
+  <path d="M48 36H1392" stroke="#222b30" stroke-width="3"/>
+  <text x="48" y="104" class="heading" style="font-size:54px">Architecture de l’agent IA</text>
+  <text x="48" y="151" style="font-size:26px">Boucle ReAct pour vérifier la disponibilité des matières d’un ordre de fabrication</text>
+  <g text-anchor="middle">
+    <rect x="510" y="183" width="420" height="83" fill="#f4f6f6" stroke="#222b30" stroke-width="1.5"/>
+    <text class="heading" x="720" y="217">Prompt système</text>
+    <text x="720" y="246">Règles de vérification et format de réponse</text>
+    <path class="arrow" d="M720 266V307"/>
+  </g>
+  <g transform="translate(0 115)">
+    <g stroke="#222b30" stroke-width="1.5" fill="#f4f6f6">
+      <rect x="48" y="267" width="327" height="128"/>
+      <rect x="1065" y="267" width="327" height="128"/>
+      <rect x="250" y="574" width="940" height="151" fill="white"/>
+    </g>
+    <path d="M476 331 720 193 964 331 720 469Z" fill="#e9f3f6" stroke="#20667c" stroke-width="2"/>
+    <path class="arrow" d="M375 331H475"/>
+    <path class="arrow" d="M964 331H1064" stroke-dasharray="8 6"/>
+    <path class="arrow" d="M598 400V573"/>
+    <path class="arrow" d="M842 574V401"/>
+    <g text-anchor="middle">
+      <text class="heading" x="211" y="314">Vérification d’un OF</text>
+      <text x="211" y="351">La machine peut-elle être</text>
+      <text x="211" y="377">alimentée pour cet ordre ?</text>
+      <text class="heading accent" x="720" y="291" style="font-size:23px">Décision de l’agent</text>
+      <text class="heading" x="720" y="335" style="font-size:34px">Mistral Small 3.2</text>
+      <text x="720" y="369">LangGraph · Exécution locale</text>
+      <text class="accent" x="1228" y="243">Si la vérification est terminée</text>
+      <text class="heading" x="1228" y="313" style="font-size:23px">Résultat de la vérification</text>
+      <text x="1228" y="352">Alimentation possible ou non</text>
+      <text class="detail" x="1228" y="378">Résultat affiché dans Django</text>
+      <text class="heading" x="720" y="612">Outils métier</text>
+      <path d="M274 633H1166M567 648V705M873 648V705" stroke="#b9c5c9" stroke-width="1.5"/>
+      <text class="tool" x="411" y="671">Lire l’ordre de fabrication</text>
+      <text class="detail" x="411" y="699">Machine et matières requises</text>
+      <text class="tool" x="720" y="671">Consulter les connexions</text>
+      <text class="detail" x="720" y="699">Sources reliées à la machine</text>
+      <text class="tool" x="1029" y="671">Vérifier la disponibilité</text>
+      <text class="detail" x="1029" y="699">Sources compatibles avec l’OF</text>
+    </g>
+    <text class="heading accent" text-anchor="end" x="583" y="463">Action</text>
+    <text class="detail" text-anchor="end" x="583" y="492">Choisit et appelle un outil</text>
+    <text class="heading accent" x="866" y="463">Observation</text>
+    <text class="detail" x="866" y="492">Lit le résultat de l’outil</text>
+    <path d="M48 766H1392" stroke="#222b30" stroke-width="2"/>
+  </g>
+</svg>

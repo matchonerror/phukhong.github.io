@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="760" viewBox="0 0 1440 760" lang="en" aria-labelledby="title description">
+  <title id="title">How the agent checks material supply</title>
+  <desc id="description">Can the current setup supply the machines listed in the production order with the materials they need?</desc>
+  <style>
+    text { font: 22px 'IBM Plex Sans', 'Segoe UI', Arial, sans-serif; fill: #526067 }
+    .heading { font-size: 26px; font-weight: 600; fill: #222b30 }
+    .number { font-size: 20px; font-weight: 600; fill: #20667c }
+  </style>
+  <rect width="1440" height="760" fill="white"/>
+  <path d="M48 35H1392" stroke="#222b30" stroke-width="3"/>
+  <text class="heading" x="48" y="99" style="font-size:52px">How the agent checks material supply</text>
+  <text x="48" y="144" style="font-size:25px">Can the current setup supply the machines listed in the production order with the materials they need?</text>
+  <g transform="translate(48 203)">
+    <rect width="628" height="143" fill="#f4f6f6" stroke="#222b30" stroke-width="1.5"/>
+    <text class="number" x="24" y="46">01</text>
+    <text class="heading" x="69" y="46">Read the production order</text>
+    <text x="24" y="87">Identify the machines, required materials and</text>
+    <text x="24" y="117">sources specified in the order.</text>
+  </g>
+  <g transform="translate(764 203)">
+    <rect width="628" height="143" fill="#f4f6f6" stroke="#222b30" stroke-width="1.5"/>
+    <text class="number" x="24" y="46">02</text>
+    <text class="heading" x="69" y="46">Check the current setup</text>
+    <text x="24" y="87">Identify available sources and trace connections</text>
+    <text x="24" y="117">through the routing tables and dosing units.</text>
+  </g>
+  <g transform="translate(350 456)">
+    <rect width="740" height="133" fill="#e9f3f6" stroke="#20667c" stroke-width="1.5"/>
+    <text class="number" x="24" y="46">03</text>
+    <text class="heading" x="69" y="46">Apply the routing rules</text>
+    <text x="24" y="87">For each machine, check whether the existing connections</text>
+    <text x="24" y="117">provide access to the required material sources.</text>
+  </g>
+  <path d="M362 346V396H1078V346M720 396V455M714 446L720 455L726 446M720 589V632M714 623L720 632L726 623" stroke="#20667c" stroke-width="2.5" fill="none"/>
+  <text class="heading" x="720" y="662" text-anchor="middle">Material supply by machine — Yes or No</text>
+  <path d="M48 699H1392" stroke="#222b30" stroke-width="2"/>
+  <text x="48" y="733" style="font-size:19px">Process overview</text>
+</svg>

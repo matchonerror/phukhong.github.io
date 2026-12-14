@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 915" width="1440" height="915" lang="en" aria-labelledby="title description">
+  <title id="title">AI agent architecture</title>
+  <desc id="description">The system prompt sets the verification rules and response format. Mistral Small 3.2 uses a ReAct loop in LangGraph to check the order, machine connections and available materials. Django displays the result.</desc>
+  <style>
+    text { font: 20px 'IBM Plex Sans', 'Segoe UI', Arial, sans-serif; fill: #526067 }
+    .heading { font-size: 25px; font-weight: 600; fill: #222b30 }
+    .accent { fill: #20667c }
+    .detail { font-size: 18px }
+    .tool { font-size: 20px; font-weight: 600; fill: #222b30 }
+    .arrow { fill: none; stroke: #20667c; stroke-width: 2.5; marker-end: url(#tip) }
+  </style>
+  <defs>
+    <marker id="tip" markerWidth="7" markerHeight="7" refX="5" refY="3.5" orient="auto">
+      <path d="M1 1L5 3.5 1 6" fill="none" stroke="#20667c"/>
+    </marker>
+  </defs>
+  <rect width="1440" height="915" fill="white"/>
+  <path d="M48 36H1392" stroke="#222b30" stroke-width="3"/>
+  <text x="48" y="104" class="heading" style="font-size:54px">AI agent architecture</text>
+  <text x="48" y="151" style="font-size:26px">How the ReAct loop checks material availability for a production order</text>
+  <g text-anchor="middle">
+    <rect x="510" y="183" width="420" height="83" fill="#f4f6f6" stroke="#222b30" stroke-width="1.5"/>
+    <text class="heading" x="720" y="217">System prompt</text>
+    <text x="720" y="246">Verification rules and response format</text>
+    <path class="arrow" d="M720 266V307"/>
+  </g>
+  <g transform="translate(0 115)">
+    <g stroke="#222b30" stroke-width="1.5" fill="#f4f6f6">
+      <rect x="48" y="267" width="327" height="128"/>
+      <rect x="1065" y="267" width="327" height="128"/>
+      <rect x="250" y="574" width="940" height="151" fill="white"/>
+    </g>
+    <path d="M476 331 720 193 964 331 720 469Z" fill="#e9f3f6" stroke="#20667c" stroke-width="2"/>
+    <path class="arrow" d="M375 331H475"/>
+    <path class="arrow" d="M964 331H1064" stroke-dasharray="8 6"/>
+    <path class="arrow" d="M598 400V573"/>
+    <path class="arrow" d="M842 574V401"/>
+    <g text-anchor="middle">
+      <text class="heading" x="211" y="314">Production order check</text>
+      <text x="211" y="351">Can the machine get the</text>
+      <text x="211" y="377">materials this order needs?</text>
+      <text class="heading accent" x="720" y="291" style="font-size:23px">Agent decision</text>
+      <text class="heading" x="720" y="335" style="font-size:34px">Mistral Small 3.2</text>
+      <text x="720" y="369">LangGraph · Local inference</text>
+      <text class="accent" x="1228" y="243">Once the check is complete</text>
+      <text class="heading" x="1228" y="313" style="font-size:23px">Material availability</text>
+      <text x="1228" y="352">Are the materials available?</text>
+      <text class="detail" x="1228" y="378">Django displays the result</text>
+      <text class="heading" x="720" y="612">Agent tools</text>
+      <path d="M274 633H1166M567 648V705M873 648V705" stroke="#b9c5c9" stroke-width="1.5"/>
+      <text class="tool" x="411" y="671">Read production order</text>
+      <text class="detail" x="411" y="699">Machine and materials needed</text>
+      <text class="tool" x="720" y="671">Check connections</text>
+      <text class="detail" x="720" y="699">Sources feeding the machine</text>
+      <text class="tool" x="1029" y="671">Check availability</text>
+      <text class="detail" x="1029" y="699">Compatible material sources</text>
+    </g>
+    <text class="heading accent" text-anchor="end" x="583" y="463">Action</text>
+    <text class="detail" text-anchor="end" x="583" y="492">Select and call a tool</text>
+    <text class="heading accent" x="866" y="463">Observation</text>
+    <text class="detail" x="866" y="492">Read the tool’s response</text>
+    <path d="M48 766H1392" stroke="#222b30" stroke-width="2"/>
+  </g>
+</svg>
