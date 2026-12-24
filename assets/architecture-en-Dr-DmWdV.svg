@@ -47,7 +47,8 @@
     <rect x="1082" y="295" width="310" height="363"/>
   </g>
   <text x="550" y="333" class="label">AI server</text>
-  <text x="550" y="390" style="font-size:21px">NVIDIA B6000 PRO GPU</text>
+  <text x="550" y="385" style="font-size:21px">NVIDIA RTX PRO 6000</text>
+  <text x="550" y="412" class="small">Blackwell</text>
   <text x="1104" y="333" class="label">Web server</text>
   <g class="node">
     <rect x="550" y="435" width="268" height="80"/>
@@ -58,7 +59,7 @@
   <g text-anchor="middle">
     <text x="468" y="567" class="small accent">Prepared</text>
     <text x="468" y="590" class="small accent">data</text>
-    <text x="684" y="485" class="section">Mistral</text>
+    <text x="684" y="484" class="label">Mistral Small 3.2</text>
     <text x="684" y="605" class="label">LangGraph</text>
     <text x="684" y="630" class="small">Workflow orchestration</text>
     <text x="961" y="552" class="accent">AI results</text>
